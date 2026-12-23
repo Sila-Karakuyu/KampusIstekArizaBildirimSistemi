@@ -1,5 +1,3 @@
-# KampusIstekArizaBildirimSistemi
-C# ve Windows Forms ile geliştirilen Kampüs İstek ve Arıza Bildirim Sistemi.
 # Kampüs İstek ve Arıza Bildirim Sistemi
 
 C# ve Windows Forms kullanılarak geliştirilen Kampüs İstek ve Arıza Bildirim Sistemi, üniversite kampüslerinde karşılaşılan teknik arızaların ve öğrencilerin isteklerinin kolayca bildirilmesini, yönetilmesini ve takip edilmesini sağlayan bir masaüstü uygulamasıdır.
