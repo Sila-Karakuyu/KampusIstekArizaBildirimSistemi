@@ -1,0 +1,61 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Proje.KampusIstekArizaBildirimSistemi.Arizalar">
+    <Position X="4.5" Y="3.25" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABAAAEAIAAAAACAAAAAECAAAAgCEQgSAgAAAIA=</HashCode>
+      <FileName>Arizalar.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proje.KampusIstekArizaBildirimSistemi.Bildirim">
+    <Position X="7" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAQAAAAIAAAAAAAUAAAEAAAAAAAEQAQAIAAAIg=</HashCode>
+      <FileName>Bildirim.cs</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" />
+  </Class>
+  <Class Name="Proje.KampusIstekArizaBildirimSistemi.Kullanicilar">
+    <Position X="13.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAABAAAAAAAAAAEAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Kullanicilar.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proje.KampusIstekArizaBildirimSistemi.Ogrenci">
+    <Position X="15.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAAABAAAAACAAAAAAAAAAQAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Ogrenci.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proje.KampusIstekArizaBildirimSistemi.TeknikServis">
+    <Position X="11.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIAAAAAAAAAAAAAAAAAAABQAAAAAgAAAIAAAAAAAAAA=</HashCode>
+      <FileName>TeknikServis.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proje.KampusIstekArizaBildirimSistemi.Yonetici">
+    <Position X="13.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QIAABAAgAAQAAAAAAAgAAAgAAAAAgAAAAwAAAAAAAAA=</HashCode>
+      <FileName>Yonetici.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Proje.KampusIstekArizaBildirimSistemi.İstekler">
+    <Position X="9.25" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAAAAAAAAAAEAAAAAAAEQAQAAAAEYA=</HashCode>
+      <FileName>İstekler.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Interface Name="Proje.KampusIstekArizaBildirimSistemi.IBildirim">
+    <Position X="9" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAIAAAAAAAAAAAEAAAAAAAEQAQAAAAAIA=</HashCode>
+      <FileName>IBildirim.cs</FileName>
+    </TypeIdentifier>
+  </Interface>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
